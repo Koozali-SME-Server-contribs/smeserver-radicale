@@ -1,0 +1,67 @@
+commit 3992d286ede8ce669ef3aa61c8adc9ba6572c792
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Oct 18 11:35:12 2015 +0200
+
+    * Sun Oct 18 2015 stephane de labrusse <stephdl@de-labrusse.fr> 0.0.3-3
+    - change path and permissions to collections
+
+commit b0b30557cbd8eb1e0c169ce60c41964c87c22d1f
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Oct 18 11:29:33 2015 +0200
+
+    * Sun Oct 18 2015 stephane de labrusse <stephdl@de-labrusse.fr> 0.0.3-3
+    - change path and permissions to collections
+
+commit 7f6885acbcd3b9feb1ccbfc81bf82a1fe12a1385
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sat Oct 17 09:27:20 2015 +0200
+
+    * Sat Oct 17 2015 stephane de labrusse <stephdl@de-labrusse.fr> 0.0.3-2
+    - /etc/rc.d/init.d/masq & /etc/services are expanding on radicale-update
+
+commit 4c63bbef09ad50005f5948c785986cffb79a0075
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Mon Oct 5 00:03:20 2015 +0200
+
+    * Sun Oct 4 2015 stephane de labrusse <stephdl@de-labrusse.fr> 0.0.3-1
+    - specific ssl certificate is used
+    - the user/group radicale run the init script
+    - hosts.allow is used now
+
+commit b8a5f1251cf34c71d4660ec940099787e7a969eb
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Oct 4 23:45:27 2015 +0200
+
+    * Sun Oct 4 2015 stephane de labrusse <stephdl@de-labrusse.fr> 0.0.2-1
+    - specific ssl certificate is used
+    - the user/group radicale run the init script
+    - hosts.allow is used now
+
+commit 112ed74a64d9e7efda1d2b239c9f800983ab848d
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Oct 4 23:40:37 2015 +0200
+
+    * Sun Oct 4 2015 stephane de labrusse <stephdl@de-labrusse.fr> 0.0.2-1
+    - specific ssl certificate is used
+    - the user/group radicale run the init script
+    - hosts.allow is used now
+
+commit 5eb05dcfdb4dea95f067b4a314347731e26ae1b3
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sat Oct 3 00:16:29 2015 +0200
+
+    * Thu Oct 1 2015 stephane de labrusse <stephdl@de-labrusse.fr> 0.0.1-3
+    - First release to sme9
+
+commit 0e4a4a3365f4e7bf707513e8efdcdc4671aa11ab
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Thu Oct 1 22:47:26 2015 +0200
+
+    * Thu Oct 1 2015 stephane de labrusse <stephdl@de-labrusse.fr> 0.0.1-3
+    - First release to sme9
+
+commit 590469c85c7d32a62418ead9cd9b98cefaa79a1a
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Thu Oct 1 21:30:28 2015 +0200
+
+    Initial commit

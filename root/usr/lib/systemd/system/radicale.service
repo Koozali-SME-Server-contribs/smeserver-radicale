@@ -1,0 +1,14 @@
+[Unit]
+Description=radicale
+After=syslog.target network-online.target
+
+[Service]
+ExecStartPre=-/usr/sbin/e-smith/service-status radicale
+ExecStart=/usr/local/bin/radicale -C /etc/radicale/config
+PIDFile=/run/radicale/radicale.pid
+Type=simple
+User=radicale
+PermissionsStartOnly=true
+
+[Install]
+WantedBy=sme-server.target
